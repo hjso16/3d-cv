@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#eef4ff">
+<meta name="description" content="Hasan Bayram’ın Unity ile hazırladığı etkileşimli özgeçmiş. Mess Notes, dalış eğitmenliği ve bilgisayar öğretmenliği.">
+<title>Hasan Bayram · 3D CV</title>
+<link rel="stylesheet" href="studio.css">
+</head>
+<body>
+<header>
+  <button class="brand" data-go="-1" aria-label="Ana sayfa">
+    <svg width="44" height="44" viewBox="0 0 44 44" fill="none" aria-hidden="true"><rect width="44" height="44" rx="14" fill="#2759ed"/><path d="M8 24c5-12 9 12 15 0s9 4 13-4M9 31c5-8 10 9 15 0s8 2 11-2" stroke="white" stroke-width="2.8" stroke-linecap="round"/><circle cx="28" cy="12" r="4" fill="#ffcb57"/></svg>
+    <span>3D Özgeçmiş</span>
+  </button>
+  <div class="actions">
+    <a href="https://github.com/hjso16" target="_blank" rel="noopener" class="github"><span data-icon="git"></span>GitHub<span data-icon="out"></span></a>
+    <button id="fullscreen" aria-label="Tam ekran" title="Tam ekran" data-icon="expand"></button>
+  </div>
+</header>
+<main>
+  <div id="copy">
+    <section id="intro">
+      <div class="eyebrow"><i></i> Merhaba, ben</div>
+      <h1>Hasan<br><em>Bayram</em><span>.</span></h1>
+      <p>Bilgisayar öğretmenliği öğrencisiyim. Mess Notes’u geliştirdim ve dalış eğitmenliği yaptım.</p>
+      <button class="primary" data-go="0">Beni tanı <span data-icon="arrow"></span></button>
+    </section>
+    <section id="detail" hidden>
+      <button data-go="-1" class="back"><span data-icon="back"></span> Odaya dön</button>
+      <h2 tabindex="-1"></h2>
+      <div id="entries"></div>
+    </section>
+  </div>
+  <div id="stage">
+    <div id="view">
+      <img src="room.png" id="preview" alt="Denizaltı penceresi, bilgisayar, kitaplık, radyo ve uyuyan kedi bulunan çalışma odası">
+      <canvas id="unity" aria-label="Üç boyutlu çalışma odası" tabindex="0"></canvas>
+      <div id="pins"></div>
+    </div>
+    <div id="hint" aria-live="polite"><span id="progress">Oda yükleniyor…</span></div>
+  </div>
+</main>
+<footer><nav aria-label="Özgeçmiş bölümleri"></nav></footer>
+<noscript>Bu odayı gezmek için JavaScript'i etkinleştir.</noscript>
+<script src="Build/{{{ LOADER_FILENAME }}}"></script>
+<script>
+window.unityConfig={
+  dataUrl:"Build/{{{ DATA_FILENAME }}}",
+  frameworkUrl:"Build/{{{ FRAMEWORK_FILENAME }}}",
+  codeUrl:"Build/{{{ CODE_FILENAME }}}",
+  companyName:"Hasan Bayram", productName:"3D CV", productVersion:"1.0",
+  devicePixelRatio:Math.min(2,window.devicePixelRatio||1)
+};
+</script>
+<script src="studio.js"></script>
+</body></html>

@@ -1,0 +1,28 @@
+{
+  "sections": [
+    {"title":"Hakkımda","items":[
+      {"title":"Hasan Bayram","text":"Bursa’da bilgisayar öğretmenliği okuyorum. Öğrendiğim bir konuyu günlük hayatta denemeyi, birlikte çalışmayı ve bildiklerimi paylaşmayı seviyorum."},
+      {"title":"Dalış eğitmenliği","text":"Dalış eğitmenliği yaptım. Su altında da sınıfta da bir beceriyi adım adım göstermeyi ve birlikte denemeyi önemsiyorum."}
+    ]},
+    {"title":"Projeler","items":[
+      {"title":"Mess Notes","text":"El yazısını, çizimleri ve PDF dosyalarını aynı panoda buluşturan bir not uygulaması geliştirdim. PDF üzerinde işaretlediğin yerler ve eklediğin notlar, belgeyi taşıdığında onunla birlikte hareket ediyor."},
+      {"title":"Üç boyutlu CV","text":"Bu odada özgeçmişimin her bölümünü bir nesneyle eşleştirdim. Modelleri ve kamera hareketlerini Unity’de C# ile hazırladım.","link":"https://github.com/hjso16/3d-cv"}
+    ]},
+    {"title":"Eğitim","items":[
+      {"title":"Bursa Uludağ Üniversitesi","text":"Bilgisayar Öğretmenliği\nEylül 2024 – Devam ediyor"},
+      {"title":"LinkedIn Learning","text":"SQL Essential Training\nSQL Server Fundamentals: Master Basic Query Techniques\nIntroduction to Data Warehouses"},
+      {"title":"Miuul","text":"Introduction to Data Science and AI\nPython Programming for Data Science\nPython Programming for Regular Expression"}
+    ]},
+    {"title":"Beceriler","items":[
+      {"title":"Python","text":"Veri bilimi ve düzenli ifadeler"},
+      {"title":"SQL ve SQLite","text":"Veritabanları ve sorgulama"},
+      {"title":"Excel ve SPSS","text":"Tablolar ve istatistiksel veri analizi"},
+      {"title":"Unity ve C#","text":"3D sahne oluşturma ve etkileşimli kamera"}
+    ]},
+    {"title":"İletişim","items":[
+      {"title":"Bursa, Türkiye","text":"Projelerim veya dalış eğitmenliği hakkında bana ulaşabilirsin."},
+      {"title":"E-posta","text":"hasanbayram2001@gmail.com","link":"mailto:hasanbayram2001@gmail.com"},
+      {"title":"GitHub","text":"@hjso16","link":"https://github.com/hjso16"}
+    ]}
+  ]
+}
