@@ -122,7 +122,7 @@ function connect(){
   send('Motion',matchMedia('(prefers-reduced-motion: reduce)').matches?1:0);
   send('FocusSection',active);
 }
-fetch('cv.json').then(r=>r.json()).then(data=>{resume=data;externalData=true;render();}).catch(()=>{});
+fetch('cv.json?v=ff667e4',{cache:'no-cache'}).then(r=>r.json()).then(data=>{resume=data;externalData=true;render();}).catch(()=>{});
 window.studioReady=json=>{
   if(!externalData)resume=JSON.parse(json);
   ready=true;render();connect();
