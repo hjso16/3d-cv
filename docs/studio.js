@@ -64,8 +64,14 @@ function render(){
     if(item.link&&/^(https:\/\/|mailto:)/.test(item.link)){
       const a=document.createElement('a');
       a.href=item.link;a.rel='noopener';a.target='_blank';
-      a.textContent=contact?item.text:'Kaynak kodu';
-      a.insertAdjacentHTML('beforeend',svg('out',16));article.append(a);
+      a.textContent=item.linkLabel||(contact?item.text:'Kaynak kodu');
+      a.insertAdjacentHTML('beforeend',svg('out',16));
+      if(item.linkPrefix){
+        const row=document.createElement('div'),prefix=document.createElement('strong');
+        row.className='project-link';
+        prefix.textContent=item.linkPrefix;
+        row.append(prefix,a);article.append(row);
+      }else article.append(a);
     }
     entries.append(article);
   });

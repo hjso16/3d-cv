@@ -7,7 +7,7 @@ public class Studio : MonoBehaviour
     public Transform fish;
     public Camera lens;
     public TextAsset data;
-    [Serializable] public class Entry { public string title, text, link; }
+    [Serializable] public class Entry { public string title, text, link, linkPrefix, linkLabel; }
     [Serializable] public class Section { public string title; public Entry[] items; }
     [Serializable] public class Resume { public Section[] sections; }
     Resume resume;
@@ -104,7 +104,10 @@ public class Studio : MonoBehaviour
                 foreach(var item in section.items) {
                     GUILayout.Label(item.title,new GUIStyle(text){fontStyle=FontStyle.Bold});
                     GUILayout.Label(item.text,text);
-                    if(!string.IsNullOrEmpty(item.link)&&GUILayout.Button("Bağlantıyı aç")) Application.OpenURL(item.link);
+                    if(!string.IsNullOrEmpty(item.link)) {
+                        var label=string.IsNullOrEmpty(item.linkLabel)?"Bağlantıyı aç":item.linkPrefix+" "+item.linkLabel;
+                        if(GUILayout.Button(label)) Application.OpenURL(item.link);
+                    }
                     GUILayout.Space(14);
                 }
                 GUILayout.EndScrollView();
